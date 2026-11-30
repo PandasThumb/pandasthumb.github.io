@@ -12,9 +12,9 @@ author: Matt Young
 </figure>
 
 The Times, which completely missed the publication in 1859, called it "The day God was dethroned." In 1860, an (unidentified) reviewer called the book,
-<blockquote>A series of arguments and inferences so revolutionary as, if established, to necessitate a radical reconstruction of the fundamental doctrines of natural history. ... It is clear that here is one of the most important contributions ever made to philosophic science.</blockquote>
+<blockquote>"A series of arguments and inferences so revolutionary as, if established, to necessitate a radical reconstruction of the fundamental doctrines of natural history. ... It is clear that here is one of the most important contributions ever made to philosophic science."</blockquote>
 It is surprising that one of the team that chose the book argued,
-<blockquote>I don't know. I'm not that impressed. I think this Darwin worship is nonsense. I think it's downstream from philosophical realism. Someone was going to come up with the idea eventually.</blockquote>
+<blockquote>"I don't know. I'm not that impressed. I think this Darwin worship is nonsense. I think it's downstream from philosophical realism. Someone was going to come up with the idea eventually."</blockquote>
 I suppose he said the same about relativity and quantum mechanics.  Another member of the team, Fred Turner, argued to the contrary,
 
 <!--more-->
