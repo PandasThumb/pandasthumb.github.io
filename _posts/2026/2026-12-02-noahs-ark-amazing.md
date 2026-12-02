@@ -98,5 +98,5 @@ It gets worse. The boat shape itself, as we have seen, is a natural geological f
 
 Pottery found, and briefly described, near the site ranges from pre-Bronze Age to Iron Age, a wide range including the traditional date for Noah’s Flood. It will be interesting to have independent descriptions of the charred wood, though why it should be connected with an Ark is not obvious. I would be amazed if anything more is found that would change anyone’s mind about the site, but if there is, I will write about it.
 
-I thank Taner Edis for helpful discussions.
+I thank Taner Edis for helpful discussions. 
 
