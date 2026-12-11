@@ -154,7 +154,7 @@ computer simulations on similar cases in genomes that
 have 0s and 1s instead of four bases.  There can be 
 considerable progress, even in their NFL cases.
 
-A worse case would be if the nest step were simply to 
+A worse case would be if the next step were simply to 
 a genotype randomly selected from those looked at; a 
 case where there was no natural selection.
 
